@@ -46,6 +46,8 @@ Here I needed to decide if I want to develop a theme or also ship language defin
 
 Before Visual Studio Code natively supported Workbench Color Customization, Me and a few other theme authors used to inject custom CSS to the system and theme the rest of the editor. To this day, Pro Colors is hosted in two different repositories. One contains the token core and one contains the spacial vscode-procolors. 
 
+This was so much for me. Keeping track of editions of Visual Studio Code and what should be added to the theme itself is enough for me to burn me out. Community feedback for adding more languages are never ending and so one man trying to keep a theme in all editors was something very hard for me. Now not only that but it became technically impossible too. 
+
 ## How It Became Pro Colors.
 
 After the first year of releasing the theme, I was obsessed with making the definitions as accurate as possible. I wanted to have every token colored and I wanted to have the colors have harmony with each other. Something that I have never seen in other themes.
